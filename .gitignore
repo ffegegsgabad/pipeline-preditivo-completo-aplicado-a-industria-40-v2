@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store
+
+# Material de apoio pessoal (não faz parte da entrega)
+planejamento/
+
+# Pasta de saída de gráficos (gráficos renderizam inline no notebook)
+outputs/
